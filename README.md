@@ -45,12 +45,14 @@ For a trial of a few minutes, set `QUICK_TEST = True`. Its numbers are not resul
 | `results/phase1_checks.json` | Evidence for the gaps: validation losses, last epoch, 95% intervals, other definitions |
 | `results/scores_seed_*.csv` | The score of every text for every attack. Texts are given by number only |
 | `results/phase1_roc.png` | ROC curves |
+| `results/run_2026-12-26/` | An earlier run with a new split for each seed: EZ-MIA 63.3 ± 1.2 |
+| `checks/threshold_overlap.py` | Compares which non-members two seeds flag at 1% FPR |
 
 The fine-tuned models are not published.
 
 ## Sources of the code
 
 - The rule that picks the texts and the EZ-score formula come from [JetBrains-Research/ez-mia](https://github.com/JetBrains-Research/ez-mia) (Apache-2.0, commit `47fc36d`) and are written again in the notebook. Two files of that repository are downloaded when the notebook runs, only to check the results.
-- The authors' repository has no code for the four simpler attacks. They follow the papers that introduced them.
+- The authors' repository has no code for the four simpler attacks. They follow the papers cited in the report.
 - Sections 6 and 7 of the notebook come from the course template.
 - The other code was written with Claude (Anthropic).

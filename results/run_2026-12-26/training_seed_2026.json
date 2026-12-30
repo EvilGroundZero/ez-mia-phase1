@@ -1,0 +1,33 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 3.65887073059082,
+      "validation_loss": 3.499057144165039
+    },
+    {
+      "epoch": 2,
+      "train_loss": 3.3702555709838866,
+      "validation_loss": 3.4785727787017824
+    },
+    {
+      "epoch": 3,
+      "train_loss": 3.222889172744751,
+      "validation_loss": 3.4822445163726807
+    }
+  ],
+  "best_epoch": 2,
+  "best_validation_loss": 3.4785727787017824,
+  "steps": 1875,
+  "seconds": 1263.6669974327087,
+  "model_files": {
+    "config.json": 962,
+    "generation_config.json": 119,
+    "model.safetensors": 497774208
+  },
+  "last_model_files": {
+    "config.json": 962,
+    "generation_config.json": 119,
+    "model.safetensors": 497774208
+  }
+}
