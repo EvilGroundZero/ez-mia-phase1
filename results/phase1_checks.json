@@ -1,0 +1,98 @@
+{
+ "1337": {
+  "Epoch kept": 2,
+  "Validation loss": [
+   3.4551185111999514,
+   3.4364041728973387,
+   3.439319898605347
+  ],
+  "Training minutes": 17.716463156541188,
+  "Scoring minutes": 4.011018431186676,
+  "GPU": "Tesla T4",
+  "95% interval": [
+   57.5,
+   66.6
+  ],
+  "Texts with N = 0": 0,
+  "Zlib, other version": [
+   5.2,
+   73.495561
+  ],
+  "Min-K%++, other version": [
+   2.65,
+   68.800575
+  ],
+  "EZ-MIA, last epoch": [
+   77.72,
+   98.987522
+  ],
+  "Reference loss, last epoch": [
+   7.249999999999999,
+   84.368853
+  ]
+ },
+ "42": {
+  "Epoch kept": 3,
+  "Validation loss": [
+   3.456637508392334,
+   3.4393530502319334,
+   3.437884246826172
+  ],
+  "Training minutes": 18.081596326828002,
+  "Scoring minutes": 4.010435752073923,
+  "GPU": "Tesla T4",
+  "95% interval": [
+   72.9,
+   81.1
+  ],
+  "Texts with N = 0": 0,
+  "Zlib, other version": [
+   6.329999999999999,
+   76.709745
+  ],
+  "Min-K%++, other version": [
+   2.92,
+   71.285984
+  ],
+  "EZ-MIA, last epoch": [
+   76.51,
+   98.968611
+  ],
+  "Reference loss, last epoch": [
+   7.000000000000001,
+   84.325181
+  ]
+ },
+ "2026": {
+  "Epoch kept": 2,
+  "Validation loss": [
+   3.458124656677246,
+   3.4342182598114013,
+   3.4395064601898193
+  ],
+  "Training minutes": 18.013946278889975,
+  "Scoring minutes": 4.013480500380198,
+  "GPU": "Tesla T4",
+  "95% interval": [
+   59.5,
+   68.9
+  ],
+  "Texts with N = 0": 0,
+  "Zlib, other version": [
+   5.33,
+   73.489558
+  ],
+  "Min-K%++, other version": [
+   2.75,
+   68.849007
+  ],
+  "EZ-MIA, last epoch": [
+   75.53999999999999,
+   98.97399
+  ],
+  "Reference loss, last epoch": [
+   7.01,
+   84.319363
+  ]
+ }
+}
